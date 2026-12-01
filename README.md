@@ -132,3 +132,7 @@ Course notes, labs, and data files, organized by class date.
 ## November 24, 2026
 
 - Notes: [The Find Max/Min Algorithm and Sorting](11_24_find_max_min_sorting.ipynb)
+
+## December 1, 2026
+
+- Notes: [Miscellaneous Odds and Ends](12_01_misc.ipynb)
